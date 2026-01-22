@@ -1,6 +1,6 @@
 module "catalogue" {
   source = "../terraform-aws-instance"
-  # ami_id = "ami-09c813fb71547fc4f"
+  # ami_id = "ami-0220d79f3f480ecf5"
   # sg_ids = ["sg-07c8acf3fa6b923fa"]
   # instance_type = "t3.micro"
   # tags = {
